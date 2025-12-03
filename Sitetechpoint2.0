@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechPoint Soluções Digitais</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#18a999; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+      --white: #e6eef6; --radius:12px; --maxw:1100px; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; background: linear-gradient(180deg,#071026 0%, #071222 60%); color:var(--white); -webkit-font-smoothing:antialiased;
+      line-height:1.5; padding:32px 16px;
+      display:flex; justify-content:center;
+    }
+    .wrap{width:100%; max-width:var(--maxw);}
+    header{display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:20px}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{
+      width:64px; height:64px; border-radius:12px; background:linear-gradient(135deg,var(--accent),#2dd4bf);
+      display:flex; align-items:center; justify-content:center; font-weight:700; color:#022; font-size:20px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.5), inset 0 -6px 18px rgba(255,255,255,0.03);
+    }
+    h1{margin:0; font-size:20px}
+    .tag{color:var(--muted); font-size:13px}
+    nav a{color:var(--muted); text-decoration:none; margin-left:18px; font-size:14px}
+    main{display:grid; gap:18px}
+    .hero{
+      background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+      padding:22px; border-radius:var(--radius); display:flex; gap:18px; align-items:center;
+      box-shadow:0 8px 30px rgba(0,0,0,0.5);
+    }
+    .hero-left{flex:1}
+    .lead{color:var(--muted); margin-top:8px}
+    .cta{margin-top:14px}
+    .btn{
+      background:linear-gradient(90deg,var(--accent),#34d399); color:#022; border:none; padding:10px 14px; border-radius:10px; cursor:pointer;
+      font-weight:700; box-shadow:0 6px 18px rgba(0,0,0,0.35);
+    }
+    .grid{
+      display:grid; grid-template-columns: 1fr 380px; gap:18px;
+    }
+    .card{background:var(--card); border-radius:12px; padding:16px; box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    h2{margin:0 0 10px 0; font-size:16px}
+    p.small{color:var(--muted); font-size:14px; margin:0}
+    ul{padding-left:18px; margin:8px 0}
+    .services li{margin-bottom:6px}
+    .departments{display:flex; gap:8px; flex-wrap:wrap}
+    .dept{background:var(--glass); padding:10px 12px; border-radius:10px; font-weight:600; color:var(--white); font-size:14px}
+    /* organograma */
+    .org-wrap{display:flex; gap:12px; align-items:center; justify-content:center; padding:12px}
+    svg.org{max-width:100%; height:auto}
+    /* Indicadores */
+    .indicator{margin-bottom:12px}
+    .bar{height:14px; background:rgba(255,255,255,0.06); border-radius:999px; overflow:hidden}
+    .bar > i{display:block; height:100%; background:linear-gradient(90deg,var(--accent),#22c1c3); width:0%; transition:width 800ms ease}
+    .ind-meta{display:flex; justify-content:space-between; font-size:13px; color:var(--muted); margin-bottom:8px}
+    .muted-note{color:var(--muted); font-size:13px}
+    /* form */
+    form .row{display:flex; gap:8px}
+    input, textarea, select{width:100%; padding:10px; border-radius:10px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:var(--white)}
+    label{font-size:13px; color:var(--muted); display:block; margin-bottom:6px}
+    .small-foot{font-size:13px; color:var(--muted); margin-top:8px}
+    footer{margin-top:20px; text-align:center; color:var(--muted); font-size:13px}
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column; align-items:flex-start; gap:10px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">TP</div>
+        <div>
+          <h1>TechPoint Soluções Digitais</h1>
+          <div class="tag">Montagem e manutenção | Suporte técnico | Consultoria em TI</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#departamentos">Departamentos</a>
+        <a href="#misVisVal">Missão</a>
+        <a href="#suporte">Suporte</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero card" aria-labelledby="hero-title">
+        <div class="hero-left">
+          <h2 id="hero-title">Soluções de TI rápidas, seguras e personalizadas</h2>
+          <p class="lead">Na TechPoint nós cuidamos dos seus equipamentos e sistemas para que você foque no que realmente importa: o seu negócio.</p>
+          <div class="cta">
+            <button class="btn" onclick="document.getElementById('suporte').scrollIntoView({behavior:'smooth'})">Abrir chamado</button>
+          </div>
+        </div>
+        <div style="width:320px; text-align:center;">
+          <img alt="ícone de suporte" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='140'><rect rx='14' width='220' height='140' fill='%230b1220'/><g fill='%2318a999' transform='translate(40,20)'><circle cx='40' cy='40' r='36' opacity='0.95'/><rect x='88' y='24' width='44' height='24' rx='6' fill='%2318a999'/></g></svg>" style="max-width:100%; border-radius:10px;"/>
+          <div class="small-foot">Atendimento profissional para pequenas e médias empresas</div>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="card" id="servicos" aria-labelledby="servicos-title">
+          <h2 id="servicos-title">Nossos serviços</h2>
+          <p class="small">A TechPoint oferece soluções completas em tecnologia para empresas e usuários finais.</p>
+          <ul class="services">
+            <li>Montagem e manutenção de computadores (desktop e servidores)</li>
+            <li>Instalação e atualização de softwares e sistemas operacionais</li>
+            <li>Consultoria em infraestrutura de rede e organização de dados</li>
+            <li>Suporte técnico presencial e remoto</li>
+            <li>Backup e políticas de segurança digital</li>
+          </ul>
+
+          <h3 style="margin-top:14px">Público-alvo</h3>
+          <p class="small">PMEs, escritórios, professores, estudantes e usuários domésticos que precisam de suporte técnico confiável.</p>
+
+          <h3 style="margin-top:14px">Justificativa</h3>
+          <p class="small">Muitas empresas locais dependem de sistemas estáveis, mas não possuem equipe interna de TI. A TechPoint preenche essa necessidade oferecendo serviços acessíveis e de qualidade.</p>
+        </section>
+
+        <aside class="card" id="indicadores" aria-labelledby="indicadores-title">
+          <h2 id="indicadores-title">Indicadores de desempenho</h2>
+          <p class="muted-note">Principais KPIs escolhidos: <strong>Taxa de Conversão</strong> e <strong>Taxa de Satisfação</strong>.</p>
+
+          <div style="margin-top:12px;">
+            <div class="indicator">
+              <div class="ind-meta"><div>Taxa de Conversão</div><div id="convVal">18%</div></div>
+              <div class="bar"><i id="convBar" style="width:18%"></i></div>
+              <p class="small-foot">Mede quantos leads/contatos viram serviços fechados. Ajuda a avaliar eficiência comercial e qualificação de leads.</p>
+            </div>
+
+            <div class="indicator">
+              <div class="ind-meta"><div>Taxa de Satisfação</div><div id="satVal">92%</div></div>
+              <div class="bar"><i id="satBar" style="width:92%"></i></div>
+              <p class="small-foot">Resultado de pesquisas pós-atendimento. Indicador direto da qualidade do suporte e fidelização.</p>
+            </div>
+
+            <hr style="border:none; height:1px; background:rgba(255,255,255,0.03); margin:12px 0">
+
+            <label for="convInput">Atualizar Conversão (%)</label>
+            <input id="convInput" type="number" min="0" max="100" value="18" />
+            <label for="satInput" style="margin-top:8px">Atualizar Satisfação (%)</label>
+            <input id="satInput" type="number" min="0" max="100" value="92" />
+            <button class="btn" style="margin-top:10px" onclick="updateIndicators()">Atualizar indicadores</button>
+            <p class="small-foot">Você pode simular valores para apresentar no trabalho.</p>
+          </div>
+        </aside>
+
+        <section class="card" id="departamentos" aria-labelledby="departamentos-title">
+          <h2 id="departamentos-title">Departamentos principais</h2>
+          <div class="departments">
+            <div class="dept">Tecnologia da Informação (TI)</div>
+            <div class="dept">Suporte Técnico</div>
+            <div class="dept">Administrativo / Financeiro</div>
+            <div class="dept">Recursos Humanos (RH)</div>
+          </div>
+
+          <h3 style="margin-top:12px">Breve descrição</h3>
+          <p class="small">Cada departamento tem funções claras: TI cuida de infraestrutura; Suporte realiza atendimentos; Administrativo controla finanças; RH gerencia pessoas.</p>
+
+          <h3 style="margin-top:12px">Sugestões rápidas</h3>
+          <ul class="services">
+            <li>Chamados online para organizar o fluxo (Suporte)</li>
+            <li>Padronizar nomes de arquivos (Organização)</li>
+          </ul>
+        </section>
+
+        <section class="card" id="misVisVal" aria-labelledby="mis-title">
+          <h2 id="mis-title">Missão · Visão · Valores</h2>
+          <p><strong>Missão:</strong> Fornecer soluções tecnológicas eficientes e acessíveis, garantindo suporte técnico de qualidade e segurança.</p>
+          <p><strong>Visão:</strong> Ser referência nacional em suporte técnico e soluções digitais, reconhecida pela inovação e excelência no atendimento.</p>
+          <p><strong>Valores:</strong> Compromisso com a qualidade; Inovação; Transparência; Agilidade; Responsabilidade; Valorização das pessoas.</p>
+        </section>
+
+        <section class="card" aria-labelledby="org-title">
+          <h2 id="org-title">Organograma</h2>
+          <div class="org-wrap">
+            <!-- Organograma simples em SVG -->
+            <svg class="org" viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Organograma">
+              <style>
+                .box { fill: #071428; stroke: #14303a; stroke-width:2; rx:8; }
+                .text { fill: #dffaf4; font-family: Arial, sans-serif; font-size:13px; font-weight:600;}
+                .line{ stroke:#0c7470; stroke-width:2; stroke-linecap:round }
+              </style>
+
+              <!-- Diretor -->
+              <rect class="box" x="220" y="10" width="160" height="48" rx="8"/>
+              <text class="text" x="300" y="40" text-anchor="middle">Diretor Geral</text>
+
+              <!-- Lines down -->
+              <line class="line" x1="300" y1="58" x2="300" y2="92" />
+
+              <!-- Departments -->
+              <rect class="box" x="30" y="100" width="150" height="44" rx="8"/>
+              <text class="text" x="105" y="128" text-anchor="middle">TI</text>
+
+              <rect class="box" x="215" y="100" width="170" height="44" rx="8"/>
+              <text class="text" x="300" y="128" text-anchor="middle">Suporte Técnico</text>
+
+              <rect class="box" x="420" y="100" width="150" height="44" rx="8"/>
+              <text class="text" x="495" y="128" text-anchor="middle">Adm / Financeiro</text>
+
+              <rect class="box" x="220" y="170" width="160" height="44" rx="8"/>
+              <text class="text" x="300" y="198" text-anchor="middle">Recursos Humanos</text>
+
+              <!-- Lines top to departments -->
+              <line class="line" x1="105" y1="100" x2="300" y2="92" />
+              <line class="line" x1="300" y1="92" x2="300" y2="100" />
+              <line class="line" x1="385" y1="100" x2="300" y2="92" />
+              <line class="line" x1="300" y1="140" x2="300" y2="170" />
+            </svg>
+          </div>
+          <p class="small-foot">Organograma simplificado: Diretor no topo e chefias dos setores principais abaixo.</p>
+        </section>
+
+        <section class="card" id="suporte" aria-labelledby="suporte-title">
+          <h2 id="suporte-title">Abrir chamado / Contato</h2>
+          <p class="muted-note">Preencha o formulário para registrar um atendimento. (Simulação local — não envia para servidor)</p>
+
+          <form id="ticketForm" onsubmit="submitTicket(event)">
+            <label for="nome">Nome do cliente</label>
+            <input id="nome" required placeholder="Ex: Carlos Silva" />
+
+            <label for="email" style="margin-top:8px">E-mail</label>
+            <input id="email" type="email" required placeholder="exemplo@cliente.com" />
+
+            <label for="tipo" style="margin-top:8px">Tipo de serviço</label>
+            <select id="tipo">
+              <option>Suporte remoto</option>
+              <option>Visita técnica</option>
+              <option>Montagem de PC</option>
+              <option>Consultoria</option>
+            </select>
+
+            <label for="descr" style="margin-top:8px">Descrição do problema</label>
+            <textarea id="descr" rows="4" placeholder="Descreva rapidamente o que está acontecendo..." required></textarea>
+
+            <div style="display:flex; gap:8px; margin-top:10px; align-items:center">
+              <button class="btn" type="submit">Registrar chamado</button>
+              <div id="ticketMsg" style="color:var(--muted); font-size:13px"></div>
+            </div>
+          </form>
+
+          <p class="small-foot" style="margin-top:12px">Exemplo de uso em sala: clique em "Registrar chamado" e mostre o comprovante para o professor.</p>
+        </section>
+
+      </div>
+
+      <footer>
+        TechPoint Soluções Digitais — Projeto acadêmico • Desenvolvido por Rest (exemplo) • contato@techpoint.exemplo
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Inicialização simples (faz a animação das barras)
+    function animateBar(el, value){
+      el.style.width = value + '%';
+    }
+    // Update indicators from inputs
+    function updateIndicators(){
+      const conv = Math.max(0, Math.min(100, Number(document.getElementById('convInput').value||0)));
+      const sat = Math.max(0, Math.min(100, Number(document.getElementById('satInput').value||0)));
+      document.getElementById('convVal').innerText = conv + '%';
+      document.getElementById('satVal').innerText = sat + '%';
+      animateBar(document.getElementById('convBar'), conv);
+      animateBar(document.getElementById('satBar'), sat);
+    }
+    // Setup initial values on load
+    document.addEventListener('DOMContentLoaded', function(){
+      updateIndicators();
+    });
+
+    // Form submission (simulado)
+    function submitTicket(e){
+      e.preventDefault();
+      const name = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const tipo = document.getElementById('tipo').value;
+      const descr = document.getElementById('descr').value.trim();
+      if(!name||!email||!descr){ return alert('Preencha todos os campos'); }
+      // Criar um "resumo" do chamado para apresentar
+      const resumo = `Chamado registrado:\nCliente: ${name}\nE-mail: ${email}\nServico: ${tipo}\nDescrição: ${descr}`;
+      // Exibe pequeno aviso visual
+      const msgEl = document.getElementById('ticketMsg');
+      msgEl.style.color = '#7ed9c9';
+      msgEl.innerText = 'Chamado registrado com sucesso! (Simulado)';
+      alert(resumo);
+      // Limpar formulário
+      document.getElementById('ticketForm').reset();
+      // restaurar msg após alguns segundos
+      setTimeout(()=>{ msgEl.innerText = ''; }, 4200);
+    }
+  </script>
+</body>
+</html>
+index.html
